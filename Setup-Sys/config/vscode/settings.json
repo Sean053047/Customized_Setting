@@ -10,7 +10,7 @@
     "settingsSync.ignoredSettings": [
     
     ],
-    "workbench.iconTheme": "vscode-icons",
+    "workbench.iconTheme": "catppuccin-mocha",
     "[python]": {
         
         "editor.formatOnType": true,

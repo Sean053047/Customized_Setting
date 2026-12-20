@@ -10,10 +10,10 @@
 | Script | 內容 |
 | --- | --- |
 | `01_base.sh` | CLI 工具、git + credential manager、tmux、fzf、uv |
-| `02_zsh.sh` | zsh、Oh My Zsh、Powerlevel10k、plugins、nvm + node |
-| `03_nvim.sh` | Neovim v0.11.6、LazyVim 設定與 plugins |
+| `02_zsh.sh` | zsh、Oh My Zsh、Powerlevel10k、plugins |
+| `03_nvim.sh` | Neovim v0.11.6、LazyVim 設定與 plugins、nodejs + npm |
 | `04_fonts.sh` | MesloLGS NF、Meslo Nerd Font、JetBrains Mono、Noto CJK |
-| `05_terminal.sh` | WezTerm、Konsole profile（由 GNOME Terminal 轉換） |
+| `05_terminal.sh` | Konsole profile（由 GNOME Terminal 轉換） |
 | `06_apps.sh` | Chrome、VS Code（設定、快捷鍵、extensions） |
 | `07_input_method.sh` | fcitx5：新酷音 + Mozc，`Super+Space` 切換 |
 | `08_vpn.sh` | openfortivpn、`nycu-vpn` 指令 |

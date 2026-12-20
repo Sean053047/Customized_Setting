@@ -8,7 +8,7 @@ FONT_DIR="$HOME/.local/share/fonts"
 log "apt fonts (VS Code editor: JetBrains Mono, Noto Sans CJK TC)"
 apt_install fonts-jetbrains-mono fonts-noto-cjk fontconfig unzip wget
 
-log "MesloLGS NF (VS Code terminal, WezTerm, Powerlevel10k)"
+log "MesloLGS NF (VS Code terminal, Powerlevel10k)"
 mkdir -p "$FONT_DIR"
 for style in Regular Bold Italic "Bold Italic"; do
     wget -O "$FONT_DIR/MesloLGS NF $style.ttf" \
