@@ -1,0 +1,12 @@
+[Hotkey]
+EnumerateWithTriggerKeys=True
+TriggerKeys=
+AltTriggerKeys=
+EnumerateGroupForwardKeys=
+EnumerateGroupBackwardKeys=
+
+[Hotkey/EnumerateForwardKeys]
+0=Super+space
+
+[Hotkey/EnumerateBackwardKeys]
+0=Shift+Super+space

@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+
+selected_name="nycu-vpn"
+tmux_running=$(pgrep tmux)
+
+cmd="sudo openfortivpn -c /etc/openfortivpn/nycu"
+
+if [[ -z $TMUX ]] && [[ -z $tmux_running ]]; then
+    tmux new-session -s $selected_name $cmd
+    exit 0
+fi
+
+tmux_running=$(pgrep tmux)
+
+tmux has-session -t $selected_name 2>/dev/null
+
+if [[ $? != 0 ]]; then
+    tmux new-session -ds $selected_name $cmd
+fi
+
+tmux attach-session -t $selected_name

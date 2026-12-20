@@ -1,0 +1,4 @@
+host = vpn.nycu.edu.tw
+port = 443
+username = <student-id>
+password = <password>

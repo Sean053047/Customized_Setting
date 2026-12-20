@@ -1,0 +1,42 @@
+// 將按鍵繫結關係放在此檔案中以覆寫預設
+[
+    {
+        "key": "ctrl+shift+c",
+        "command": "-claude-code-chat.openChat"
+    },
+    {
+        "key": "ctrl+shift+c",
+        "command": "-workbench.action.terminal.openNativeConsole",
+        "when": "!isSessionsWindow && !terminalFocus"
+    },
+    {
+    "key": "ctrl+shift+c",
+    "command": "runCommands",
+    "args": { "commands": ["workbench.action.toggleMaximizedAuxiliaryBar", "claude-vscode.editor.openLast","claude-vscode.focus"] },
+    "when": "!(auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary')"
+    },
+    
+    {
+    "key": "ctrl+shift+c",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    // Claude 側邊欄已經顯示：切換放大 / 恢復，並 focus 在輸入框
+    {
+    "key": "ctrl+alt+c",
+    "command": "runCommands",
+    "args": { "commands": ["workbench.action.toggleMaximizedAuxiliaryBar", "claude-vscode.focus"] },
+    "when": "auxiliaryBarVisible && activeAuxiliary == 'workbench.view.extension.claude-sidebar-secondary'"
+    },
+    // 底部面板：未開啟時打開，已開啟時切換放大 / 恢復
+    {
+    "key": "ctrl+shift+j",
+    "command": "workbench.action.togglePanel",
+    "when": "!panelVisible"
+    },
+    {
+    "key": "ctrl+shift+j",
+    "command": "workbench.action.toggleMaximizedPanel",
+    "when": "panelVisible"
+    },
+]

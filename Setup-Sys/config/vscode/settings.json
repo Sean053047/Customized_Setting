@@ -1,0 +1,309 @@
+{
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.tabCompletion": "on",
+    "git.autofetch": true,
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "files.autoSave": "onFocusChange",
+    "settingsSync.ignoredExtensions": [
+    
+    ],
+    "settingsSync.ignoredSettings": [
+    
+    ],
+    "workbench.iconTheme": "vscode-icons",
+    "[python]": {
+        
+        "editor.formatOnType": true,
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "better-comments.tags": [
+        {
+            "tag": "!",
+            "color": "#FF2D00",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "?",
+            "color": "#3498DB",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "//",
+            "color": "#474747",
+            "strikethrough": true,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "todo",
+            "color": "#FF8C00",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "*",
+            "color": "#98C379",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "@",
+            "color": "#93679E",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "+",
+            "color": "#C75F28",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": true,
+            "italic": false
+        },
+        {
+            "tag": "-",
+            "color": "#B4B5B3",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        }
+    ],
+    "terminal.integrated.fontFamily": "'MesloLGS NF', 'MesloLGS Nerd Font Mono', monospace",
+    "markdown-preview-enhanced.previewTheme": "github-dark.css",
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "terminal.integrated.inheritEnv": false,
+    "cmake.pinnedCommands": [
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ],
+    "explorer.confirmDragAndDrop": false,
+    "github.copilot.advanced": {
+    
+        
+    },
+    "github.copilot.chat.completionContext.typescript.mode": "on",
+    "gitlens.launchpad.indicator.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "terminal.integrated.commandsToSkipShell": [
+        "matlab.interrupt"
+    ],
+    "gitlens.ai.model": "gitkraken",
+    "gitlens.ai.gitkraken.model": "gemini:gemini-2.0-flash",
+    "python.analysis.diagnosticSeverityOverrides": {
+        
+    },
+    "C_Cpp.autocompleteAddParentheses": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "cpp": false,
+        "python": true
+    },
+    "editor.quickSuggestionsDelay": 3,
+    "editor.quickSuggestions": {
+        "other": "off"
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "sidebar",
+    "claudeCodeChat.environment.variables": {},
+    "claudeCodeChat.thinking.intensity": "think-harder",
+    "notebook.output.textLineLimit": 40,
+    "claudeCode.hideOnboarding": true,
+    "claudeCode.newLook": true,
+    "claudeCode.archiveInactiveSessions": 7,
+    "claude-code-extension.autoStartCommand": "claude -c",
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.fontFamily": "'JetBrains Mono', 'Noto Sans CJK TC', monospace",
+    "editor.fontSize": 14,
+    "editor.lineHeight": 1.5,
+    "editor.fontLigatures": true,
+    "terminal.integrated.initialHint": false,
+    "editor.tokenColorCustomizations": {
+        "[Bearded Theme Milkshake Blueberry]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "source.python comment"
+                    ],
+                    "settings": {
+                        "foreground": "#636073be"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python string"
+                    ],
+                    "settings": {
+                        "foreground": "#007614"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python string.quoted.docstring.multi.python",
+                        "source.python punctuation.definition.string.begin.python"
+                    ],
+                    "settings": {
+                        "foreground": "#364908d4"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python constant.numeric",
+                        "source.python entity.other.inherited-class.python"
+                    ],
+                    "settings": {
+                        "foreground": "#9d5200"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python constant.language",
+                        "source.python constant.character.escape",
+                        "source.python constant.other.caps",
+                        "source.python constant.character.format.placeholder.other.python"
+                    ],
+                    "settings": {
+                        "foreground": "#b21f1f"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python storage.type.string.python",
+                        "source.python entity.name.type.class",
+                        "source.python support.type",
+                        "source.python support.type.python"
+                    ],
+                    "settings": {
+                        "foreground": "#631db3"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python storage.type.function",
+                        "source.python storage.type.class"
+                    ],
+                    "settings": {
+                        "foreground": "#007a7a"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python storage.modifier",
+                        "source.python keyword.control",
+                        "source.python keyword.control.import",
+                        "source.python keyword.control.flow",
+                        "source.python keyword.operator.logical.python"
+                    ],
+                    "settings": {
+                        "foreground": "#a37003"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python keyword.operator"
+                    ],
+                    "settings": {
+                        "foreground": "#06050a"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python entity.name.function",
+                        "source.python support.function",
+                        "source.python support.function.builtin.python",
+                        "source.python support.function.magic.python",
+                        "source.python meta.function-call.generic.python",
+                        "source.python meta.function-call.arguments.python"
+                    ],
+                    "settings": {
+                        "foreground": "#0064a7"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python entity.name.function.decorator",
+                        "source.python variable.parameter",
+                        "source.python punctuation.definition.decorator"
+                    ],
+                    "settings": {
+                        "foreground": "#a41c8b"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python support.variable"
+                    ],
+                    "settings": {
+                        "foreground": "#000000"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.python variable",
+                        "source.python variable.other",
+                        "source.python variable.language",
+                        "source.python variable.other.constant"
+                    ],
+                    "settings": {
+                        "foreground": "#b92451"
+                    }
+                }
+            ]
+        }
+    },
+    "editor.semanticTokenColorCustomizations": {
+        "[Bearded Theme Milkshake Blueberry]": {
+            "rules": {
+                "class.declaration:python": "#631db3",
+                "class.decorator:python": "#a41c8b",
+                "enumMember:python": "#631db3",
+                "meta.decorator:python": "#a41c8b",
+                "namespace:python": "#0064a7",
+                "parameter:python": "#a41c8b",
+                "property:python": "#9d5200",
+                "property.declaration:python": "#06050a",
+                "variable:python": "#b92451",
+                "variable.defaultLibrary:python": "#007a7a",
+                "function:python": "#0064a7",
+                "method:python": "#0064a7",
+                "class:python": "#631db3"
+            }
+        }
+    },
+    "workbench.colorCustomizations": {
+        "[Bearded Theme Milkshake Blueberry]": {
+            "editorInlayHint.foreground": "#000000be",
+            "editorGhostText.foreground": "#06050a85",
+            "editorCodeLens.foreground": "#00000093"
+        }
+    },
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "sourcery.codeLens": false,
+    "sourcery.suggestFixes": false
+}
